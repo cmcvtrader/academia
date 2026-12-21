@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academy Artist PMU | Micropigmentación de cejas y cuero cabelludo</title>
+  <meta name="description" content="Academy Artist PMU: formación en micropigmentación de cejas y micropigmentación capilar con la profesora Ana Gabriela PMU. Cursos, temario básico y preguntas frecuentes.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Academy Artist PMU">
+  <meta name="theme-color" content="#0d0b09">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Academy Artist PMU">
+  <meta property="og:title" content="Academy Artist PMU | Micropigmentación de cejas y cuero cabelludo">
+  <meta property="og:description" content="Formación en micropigmentación de cejas y cuero cabelludo con Ana Gabriela PMU: técnica, criterio estético y práctica guiada.">
+  <meta name="twitter:card" content="summary">
+  <!-- TODO: añadir URL canónica, og:url y og:image cuando el dominio definitivo esté activo. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b09'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' fill='%23c9a45c' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Academy Artist PMU",
+    "description": "Academia de micropigmentación de cejas y cuero cabelludo.",
+    "founder": { "@type": "Person", "name": "Ana Gabriela PMU" }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0d0b09;
+      --bg-soft: #161210;
+      --card: #1c1713;
+      --line: rgba(201, 164, 92, .28);
+      --gold: #c9a45c;
+      --gold-soft: #e4c98a;
+      --text: #f3ead9;
+      --muted: #cbbfa8;
+      --radius: 18px;
+      --max: 1140px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    h1, h2, h3, .brand { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+    a { color: var(--gold-soft); }
+    img { max-width: 100%; display: block; }
+    .skip-link {
+      position: absolute; left: -9999px; top: 0; z-index: 100;
+      background: var(--gold); color: #171208; padding: .6rem 1rem;
+    }
+    .skip-link:focus { left: 0; }
+    .wrap { width: min(var(--max), 100% - 2.5rem); margin-inline: auto; }
+    header.site {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(13, 11, 9, .92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .9rem 0; }
+    .brand { color: var(--text); text-decoration: none; font-size: 1.25rem; letter-spacing: .04em; }
+    .brand span { color: var(--gold); }
+    .nav-toggle {
+      display: none; background: none; border: 1px solid var(--line);
+      color: var(--text); border-radius: 10px; padding: .45rem .8rem; cursor: pointer;
+    }
+    nav.menu ul { display: flex; gap: 1.6rem; list-style: none; margin: 0; padding: 0; }
+    nav.menu a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+    nav.menu a:hover, nav.menu a:focus { color: var(--gold-soft); }
+    section { padding: 5rem 0; }
+    section.alt { background: var(--bg-soft); border-block: 1px solid var(--line); }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: .28em; font-size: .78rem;
+      color: var(--gold); margin: 0 0 1rem;
+    }
+    h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.08; margin: 0 0 1.2rem; }
+    h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.15; margin: 0 0 1rem; }
+    h3 { font-size: 1.3rem; margin: 0 0 .6rem; }
+    .lead { font-size: 1.15rem; color: var(--muted); max-width: 42rem; }
+    .hero {
+      padding: 7rem 0 6rem;
+      background:
+        radial-gradient(60rem 30rem at 85% -10%, rgba(201,164,92,.22), transparent 60%),
+        radial-gradient(40rem 24rem at -10% 110%, rgba(201,164,92,.12), transparent 60%),
+        var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2.2rem; }
+    .btn {
+      display: inline-block; padding: .85rem 1.7rem; border-radius: 999px;
+      text-decoration: none; font-weight: 600; border: 1px solid var(--gold);
+    }
+    .btn.primary { background: linear-gradient(135deg, var(--gold-soft), var(--gold)); color: #1a1305; }
+    .btn.ghost { color: var(--gold-soft); background: transparent; }
+    .btn:hover, .btn:focus { filter: brightness(1.08); }
+    .grid { display: grid; gap: 1.4rem; margin-top: 2.5rem; }
+    .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 1.8rem;
+    }
+    .card p { color: var(--muted); margin: 0; }
+    .card .tag {
+      display: inline-block; color: var(--gold); border: 1px solid var(--line);
+      border-radius: 999px; padding: .15rem .8rem; font-size: .8rem;
+      letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1rem;
+    }
+    .split { display: grid; grid-template-columns: 1fr 1.4fr; gap: 3rem; align-items: start; }
+    .portrait {
+      aspect-ratio: 4 / 5; border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background:
+        radial-gradient(18rem 18rem at 50% 30%, rgba(201,164,92,.35), transparent 65%),
+        linear-gradient(160deg, #2a2118, #14100c);
+      display: grid; place-items: center; text-align: center; padding: 2rem;
+    }
+    .portrait .initials { font-family: Georgia, serif; font-size: 4rem; color: var(--gold); }
+    .portrait p { color: var(--muted); margin: .5rem 0 0; }
+    ul.check { list-style: none; padding: 0; margin: 1.2rem 0 0; }
+    ul.check li { padding-left: 1.7rem; position: relative; margin-bottom: .7rem; color: var(--muted); }
+    ul.check li::before { content: "✦"; color: var(--gold); position: absolute; left: 0; }
+    ol.modules { counter-reset: mod; list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 1rem; }
+    ol.modules li {
+      counter-increment: mod; background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 1.4rem 1.6rem 1.4rem 4.6rem; position: relative;
+    }
+    ol.modules li::before {
+      content: counter(mod, decimal-leading-zero);
+      position: absolute; left: 1.4rem; top: 1.2rem;
+      font-family: Georgia, serif; font-size: 1.4rem; color: var(--gold);
+    }
+    ol.modules p { color: var(--muted); margin: .3rem 0 0; }
+    details.faq {
+      border: 1px solid var(--line); border-radius: var(--radius);
+      background: var(--card); padding: 1.2rem 1.6rem; margin-top: 1rem;
+    }
+    details.faq summary { cursor: pointer; font-family: Georgia, serif; font-size: 1.1rem; }
+    details.faq p { color: var(--muted); margin: .8rem 0 0; }
+    form.contact { display: grid; gap: 1rem; margin-top: 2rem; }
+    form.contact label { display: grid; gap: .4rem; color: var(--muted); font-size: .95rem; }
+    form.contact input, form.contact select, form.contact textarea {
+      background: #100d0a; border: 1px solid var(--line); border-radius: 12px;
+      color: var(--text); padding: .8rem 1rem; font: inherit; width: 100%;
+    }
+    form.contact fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 1rem; }
+    .note { color: var(--muted); font-size: .95rem; }
+    footer.site { border-top: 1px solid var(--line); padding: 2.5rem 0; color: var(--muted); }
+    footer.site .wrap { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    @media (max-width: 860px) {
+      .grid.cols-3, .grid.cols-2, .split { grid-template-columns: 1fr; }
+      section { padding: 3.5rem 0; }
+      .hero { padding: 4.5rem 0 4rem; }
+      .nav-toggle { display: inline-block; }
+      nav.menu { display: none; position: absolute; inset: 100% 0 auto 0; background: var(--bg-soft); border-bottom: 1px solid var(--line); }
+      nav.menu.open { display: block; }
+      nav.menu ul { flex-direction: column; gap: 0; padding: .5rem 1.25rem 1rem; }
+      nav.menu a { display: block; padding: .7rem 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">Academy <span>Artist PMU</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">Menú</button>
+      <nav class="menu" id="menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#profesora">Profesora</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#temario">Temario</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <p class="eyebrow">Academia de micropigmentación</p>
+        <h1>El arte de la micropigmentación de cejas y cuero cabelludo</h1>
+        <p class="lead">En Academy Artist PMU aprendes técnica, diseño y criterio estético para trabajar las cejas y el cuero cabelludo con resultados naturales, seguros y profesionales.</p>
+        <div class="actions">
+          <a class="btn primary" href="#cursos">Ver los cursos</a>
+          <a class="btn ghost" href="#contacto">Pedir información</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cursos -->
+    <section id="cursos" aria-labelledby="titulo-cursos">
+      <div class="wrap">
+        <p class="eyebrow">Formación</p>
+        <h2 id="titulo-cursos">Nuestros cursos</h2>
+        <p class="lead">Programas pensados tanto para quienes empiezan en la micropigmentación como para profesionales que quieren perfeccionar su técnica.</p>
+        <div class="grid cols-3">
+          <article class="card">
+            <span class="tag">Cejas</span>
+            <h3>Micropigmentación de cejas</h3>
+            <p>Diseño y visagismo, elección de pigmentos, técnicas de sombreado y pelo a pelo, y corrección de trabajos anteriores.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Capilar</span>
+            <h3>Micropigmentación de cuero cabelludo</h3>
+            <p>Tricopigmentación para densificar visualmente zonas con poca densidad, definir la línea frontal y disimular cicatrices.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Perfeccionamiento</span>
+            <h3>Perfeccionamiento y mentoría</h3>
+            <p>Revisión de casos, refinamiento de la técnica y acompañamiento para profesionales que ya trabajan en cabina.</p>
+          </article>
+        </div>
+        <p class="note">Las fechas, modalidades y condiciones de cada edición se publicarán en esta página y en los canales oficiales de la academia.</p>
+      </div>
+    </section>
+
+    <!-- Profesora -->
+    <section class="alt" id="profesora" aria-labelledby="titulo-profesora">
+      <div class="wrap split">
+        <div class="portrait" role="img" aria-label="Retrato de Ana Gabriela PMU, próximamente">
+          <div>
+            <div class="initials" aria-hidden="true">AG</div>
+            <p>Fotografía próximamente</p>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">Tu profesora</p>
+          <h2 id="titulo-profesora">Ana Gabriela PMU</h2>
+          <p class="lead">Especialista en micropigmentación de cejas y cuero cabelludo, Ana Gabriela comparte en la academia el método con el que trabaja a diario: precisión técnica, respeto por la anatomía de cada rostro y una búsqueda constante del resultado natural.</p>
+          <ul class="check">
+            <li>Formación cercana, con corrección personalizada de cada práctica.</li>
+            <li>Enfoque en la seguridad, la higiene y el cuidado de la piel.</li>
+            <li>Criterio estético para adaptar cada diseño a la persona, no a una plantilla.</li>
+          </ul>
+          <!-- TODO: completar con la trayectoria y credenciales verificadas de Ana Gabriela. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section id="beneficios" aria-labelledby="titulo-beneficios">
+      <div class="wrap">
+        <p class="eyebrow">Por qué la academia</p>
+        <h2 id="titulo-beneficios">Beneficios de formarte con nosotros</h2>
+        <div class="grid cols-2">
+          <article class="card">
+            <h3>Práctica guiada</h3>
+            <p>Ejercicios progresivos sobre piel sintética y modelos, siempre con supervisión y corrección en el momento.</p>
+          </article>
+          <article class="card">
+            <h3>Grupos reducidos</h3>
+            <p>Atención personalizada para resolver dudas y adaptar el ritmo a tu nivel de partida.</p>
+          </article>
+          <article class="card">
+            <h3>Material de estudio</h3>
+            <p>Apuntes y guías de repaso para que puedas revisar la teoría y los protocolos cuando lo necesites.</p>
+          </article>
+          <article class="card">
+            <h3>Acompañamiento posterior</h3>
+            <p>Seguimiento tras el curso para ayudarte en tus primeros trabajos y en la evolución de tu técnica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Temario -->
+    <section class="alt" id="temario" aria-labelledby="titulo-temario">
+      <div class="wrap">
+        <p class="eyebrow">Programa</p>
+        <h2 id="titulo-temario">Temario básico</h2>
+        <p class="lead">Una base común para ambos cursos, que luego se profundiza según la especialidad que elijas.</p>
+        <ol class="modules">
+          <li>
+            <h3>Fundamentos y piel</h3>
+            <p>Anatomía y tipos de piel, proceso de cicatrización y factores que influyen en la retención del pigmento.</p>
+          </li>
+          <li>
+            <h3>Seguridad e higiene</h3>
+            <p>Protocolos de cabina, material desechable, contraindicaciones y consentimiento informado.</p>
+          </li>
+          <li>
+            <h3>Colorimetría y pigmentos</h3>
+            <p>Teoría del color, selección y mezcla de pigmentos según el tono de piel y el resultado buscado.</p>
+          </li>
+          <li>
+            <h3>Diseño y visagismo</h3>
+            <p>Medición y diseño de cejas; planificación de la línea frontal y de la densidad en el cuero cabelludo.</p>
+          </li>
+          <li>
+            <h3>Técnica y práctica</h3>
+            <p>Profundidad, velocidad y patrones de trabajo, con práctica supervisada paso a paso.</p>
+          </li>
+          <li>
+            <h3>Cuidados y retoques</h3>
+            <p>Indicaciones posteriores al procedimiento, sesiones de retoque y seguimiento del resultado.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-labelledby="titulo-faq">
+      <div class="wrap">
+        <p class="eyebrow">Dudas habituales</p>
+        <h2 id="titulo-faq">Preguntas frecuentes</h2>
+        <details class="faq">
+          <summary>¿Necesito experiencia previa para inscribirme?</summary>
+          <p>No para los cursos de iniciación: el programa parte de los fundamentos. Si ya trabajas en micropigmentación, el curso de perfeccionamiento se adapta a tu nivel.</p>
+        </details>
+        <details class="faq">
+          <summary>¿El curso incluye práctica?</summary>
+          <p>Sí. La formación combina teoría con práctica guiada y corrección personalizada por parte de la profesora.</p>
+        </details>
+        <details class="faq">
+          <summary>¿Qué necesito llevar?</summary>
+          <p>Al confirmar tu plaza recibirás la lista de material recomendado y todo lo que la academia pone a tu disposición durante el curso.</p>
+        </details>
+        <details class="faq">
+          <summary>¿Cómo me inscribo?</summary>
+          <p>Escríbenos desde la sección de contacto indicando el curso que te interesa y te informaremos de las próximas ediciones y del proceso de reserva.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="alt" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="wrap">
+        <p class="eyebrow">Contacto</p>
+        <h2 id="titulo-contacto">Pide información</h2>
+        <p class="lead">Cuéntanos qué curso te interesa y te avisaremos de las próximas ediciones.</p>
+        <!-- TODO: conectar el formulario con el canal oficial de la academia (correo o servicio de formularios). -->
+        <form class="contact" action="#contacto" method="get">
+          <fieldset disabled>
+            <label>Nombre
+              <input type="text" name="nombre" autocomplete="name" placeholder="Tu nombre">
+            </label>
+            <label>Correo electrónico
+              <input type="email" name="correo" autocomplete="email" placeholder="tu@correo.com">
+            </label>
+            <label>Curso de interés
+              <select name="curso">
+                <option>Micropigmentación de cejas</option>
+                <option>Micropigmentación de cuero cabelludo</option>
+                <option>Perfeccionamiento y mentoría</option>
+              </select>
+            </label>
+            <label>Mensaje
+              <textarea name="mensaje" rows="4" placeholder="Cuéntanos tu experiencia y qué te gustaría aprender"></textarea>
+            </label>
+            <div><button class="btn primary" type="submit">Enviar solicitud</button></div>
+          </fieldset>
+        </form>
+        <p class="note">El formulario estará disponible muy pronto. Mientras tanto, los canales oficiales de contacto se anunciarán en esta misma página.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>© <span id="anio">2026</span> Academy Artist PMU. Todos los derechos reservados.</p>
+      <p>Micropigmentación de cejas y cuero cabelludo · Ana Gabriela PMU</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.querySelector('.nav-toggle');
+      var menu = document.getElementById('menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var open = menu.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
+          toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+        });
+        menu.addEventListener('click', function (event) {
+          if (event.target.closest('a')) {
+            menu.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      var year = document.getElementById('anio');
+      if (year) year.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>
